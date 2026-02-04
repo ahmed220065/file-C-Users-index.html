@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>د. آية جابر - أخصائية تخاطب</title>
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;900&family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Sidebar -->
+    <div class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+            <div class="logo-container">
+                <i class="fas fa-comments"></i>
+                <h3 class="sidebar-title" data-en="Dr. Aya Jaber" data-ar="د. آية جابر">د. آية جابر</h3>
+            </div>
+            <button class="sidebar-toggle" id="sidebarToggle">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        
+        <nav class="sidebar-nav">
+            <a href="#home" class="nav-link active" data-page="home">
+                <i class="fas fa-home"></i>
+                <span data-en="Home" data-ar="الرئيسية">الرئيسية</span>
+            </a>
+            <a href="#appointments" class="nav-link" data-page="appointments">
+                <i class="fas fa-calendar-check"></i>
+                <span data-en="Appointments" data-ar="المواعيد">المواعيد</span>
+            </a>
+            <a href="#bookings" class="nav-link" data-page="bookings">
+                <i class="fas fa-clock"></i>
+                <span data-en="My Bookings" data-ar="حجوزاتي">حجوزاتي</span>
+            </a>
+            <a href="#services" class="nav-link" data-page="services">
+                <i class="fas fa-heartbeat"></i>
+                <span data-en="Services" data-ar="الخدمات">الخدمات</span>
+            </a>
+            <a href="#about" class="nav-link" data-page="about">
+                <i class="fas fa-user-md"></i>
+                <span data-en="About" data-ar="عن الدكتورة">عن الدكتورة</span>
+            </a>
+            <a href="#contact" class="nav-link" data-page="contact">
+                <i class="fas fa-envelope"></i>
+                <span data-en="Contact" data-ar="اتصل بنا">اتصل بنا</span>
+            </a>
+        </nav>
+        
+        <div class="sidebar-footer">
+            <div class="theme-controls">
+                <button class="theme-btn" id="themeToggle">
+                    <i class="fas fa-moon"></i>
+                    <span data-en="Dark Mode" data-ar="الوضع الداكن">الوضع الداكن</span>
+                </button>
+                <button class="lang-btn" id="langToggle">
+                    <i class="fas fa-language"></i>
+                    <span data-en="العربية" data-ar="English">English</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Mobile Menu Toggle -->
+    <button class="mobile-menu-btn" id="mobileMenuBtn">
+        <i class="fas fa-bars"></i>
+    </button>
+
+    <!-- Main Content -->
+    <div class="main-content" id="mainContent">
+        <!-- Hero Section -->
+        <section id="home" class="page-section active hero-section">
+            <div class="hero-bg"></div>
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-6 hero-text">
+                        <div class="badge-container">
+                            <span class="badge-custom" data-en="Speech Therapy Specialist" data-ar="أخصائية تخاطب">أخصائية تخاطب</span>
+                        </div>
+                        <h1 class="hero-title" data-en="Dr. Aya Jaber" data-ar="د. آية جابر">د. آية جابر</h1>
+                        <p class="hero-subtitle" data-en="Speech Therapist | Communication Expert" data-ar="أخصائية تخاطب | خبيرة التواصل">أخصائية تخاطب | خبيرة التواصل</p>
+                        <p class="hero-description" data-en="Helping children and adults achieve clear communication and confident speech through specialized therapy and personalized care." data-ar="مساعدة الأطفال والكبار على تحقيق التواصل الواضح والكلام الواثق من خلال العلاج المتخصص والرعاية الشخصية.">
+                            مساعدة الأطفال والكبار على تحقيق التواصل الواضح والكلام الواثق من خلال العلاج المتخصص والرعاية الشخصية.
+                        </p>
+                        <div class="cta-buttons">
+                            <button class="btn-primary" onclick="navigateTo('appointments')" data-en="Book Appointment" data-ar="احجز موعد">
+                                <i class="fas fa-calendar-plus"></i>
+                                احجز موعد
+                            </button>
+                            <button class="btn-secondary" onclick="navigateTo('contact')" data-en="Contact Us" data-ar="اتصل بنا">
+                                <i class="fas fa-phone"></i>
+                                اتصل بنا
+                            </button>
+                        </div>
+                    </div>
+                    <div class="col-lg-6 hero-image">
+                        <div class="image-wrapper">
+                            <div class="floating-card card-1">
+                                <i class="fas fa-user-check"></i>
+                                <div>
+                                    <h4>500+</h4>
+                                    <p data-en="Happy Clients" data-ar="عميل سعيد">عميل سعيد</p>
+                                </div>
+                            </div>
+                            <div class="floating-card card-2">
+                                <i class="fas fa-award"></i>
+                                <div>
+                                    <h4>4+</h4>
+                                    <p data-en="Years Experience" data-ar="سنوات خبرة">سنوات خبرة</p>
+                                </div>
+                            </div>
+                            <div class="doctor-illustration">
+                                <i class="fas fa-user-doctor"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Appointments Section -->
+        <section id="appointments" class="page-section appointments-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title" data-en="Book Your Appointment" data-ar="احجز موعدك">احجز موعدك</h2>
+                    <p class="section-subtitle" data-en="Choose your preferred date and time" data-ar="اختر التاريخ والوقت المناسب">اختر التاريخ والوقت المناسب</p>
+                </div>
+                
+                <div class="booking-container">
+                    <div class="row g-4">
+                        <div class="col-lg-6">
+                            <div class="booking-form-card">
+                                <h3 data-en="Patient Information" data-ar="بيانات المريض">بيانات المريض</h3>
+                                <form id="bookingForm">
+                                    <div class="form-group">
+                                        <label for="patientName">
+                                            <i class="fas fa-user"></i>
+                                            <span data-en="Full Name" data-ar="الاسم الكامل">الاسم الكامل</span>
+                                        </label>
+                                        <input type="text" class="form-control" id="patientName" required data-en-placeholder="Enter your full name" data-ar-placeholder="أدخل اسمك الكامل" placeholder="أدخل اسمك الكامل">
+                                    </div>
+                                    
+                                    <div class="form-group">
+                                        <label for="patientPhone">
+                                            <i class="fas fa-phone"></i>
+                                            <span data-en="Phone Number" data-ar="رقم الهاتف">رقم الهاتف</span>
+                                        </label>
+                                        <input type="tel" class="form-control" id="patientPhone" required data-en-placeholder="Enter your phone number" data-ar-placeholder="أدخل رقم هاتفك" placeholder="أدخل رقم هاتفك">
+                                    </div>
+                                    
+                                    <div class="form-group">
+                                        <label for="appointmentDate">
+                                            <i class="fas fa-calendar"></i>
+                                            <span data-en="Appointment Date" data-ar="تاريخ الموعد">تاريخ الموعد</span>
+                                        </label>
+                                        <input type="date" class="form-control" id="appointmentDate" required>
+                                    </div>
+                                    
+                                    <div class="form-group">
+                                        <label for="appointmentTime">
+                                            <i class="fas fa-clock"></i>
+                                            <span data-en="Appointment Time" data-ar="وقت الموعد">وقت الموعد</span>
+                                        </label>
+                                        <select class="form-control" id="appointmentTime" required>
+                                            <option value="" data-en="Select Time" data-ar="اختر الوقت">اختر الوقت</option>
+                                            <option value="09:00">09:00 AM</option>
+                                            <option value="10:00">10:00 AM</option>
+                                            <option value="11:00">11:00 AM</option>
+                                            <option value="12:00">12:00 PM</option>
+                                            <option value="14:00">02:00 PM</option>
+                                            <option value="15:00">03:00 PM</option>
+                                            <option value="16:00">04:00 PM</option>
+                                            <option value="17:00">05:00 PM</option>
+                                        </select>
+                                    </div>
+                                    
+                                    <div class="form-group">
+                                        <label for="appointmentType">
+                                            <i class="fas fa-stethoscope"></i>
+                                            <span data-en="Appointment Type" data-ar="نوع الموعد">نوع الموعد</span>
+                                        </label>
+                                        <select class="form-control" id="appointmentType" required>
+                                            <option value="" data-en="Select Type" data-ar="اختر النوع">اختر النوع</option>
+                                            <option value="assessment" data-en="Initial Assessment" data-ar="تقييم أولي">تقييم أولي</option>
+                                            <option value="therapy" data-en="Therapy Session" data-ar="جلسة علاجية">جلسة علاجية</option>
+                                            <option value="followup" data-en="Follow-up" data-ar="متابعة">متابعة</option>
+                                            <option value="consultation" data-en="Consultation" data-ar="استشارة">استشارة</option>
+                                        </select>
+                                    </div>
+                                    
+                                    <div class="form-group">
+                                        <label for="notes">
+                                            <i class="fas fa-notes-medical"></i>
+                                            <span data-en="Notes (Optional)" data-ar="ملاحظات (اختياري)">ملاحظات (اختياري)</span>
+                                        </label>
+                                        <textarea class="form-control" id="notes" rows="3" data-en-placeholder="Any additional information..." data-ar-placeholder="أي معلومات إضافية..." placeholder="أي معلومات إضافية..."></textarea>
+                                    </div>
+                                    
+                                    <button type="submit" class="btn-submit">
+                                        <i class="fas fa-check-circle"></i>
+                                        <span data-en="Confirm Booking" data-ar="تأكيد الحجز">تأكيد الحجز</span>
+                                    </button>
+                                </form>
+                            </div>
+                        </div>
+                        
+                        <div class="col-lg-6">
+                            <div class="info-cards">
+                                <div class="info-card">
+                                    <i class="fas fa-clock"></i>
+                                    <h4 data-en="Working Hours" data-ar="ساعات العمل">ساعات العمل</h4>
+                                    <p data-en="Saturday - Thursday: 9:00 AM - 6:00 PM" data-ar="السبت - الخميس: 9:00 ص - 6:00 م">السبت - الخميس: 9:00 ص - 6:00 م</p>
+                                    <p data-en="Friday: Closed" data-ar="الجمعة: مغلق">الجمعة: مغلق</p>
+                                </div>
+                                
+                                <div class="info-card">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                    <h4 data-en="Clinic Location" data-ar="موقع العيادة">موقع العيادة</h4>
+                                    <p data-en="123 Medical Street, Cairo, Egypt" data-ar="123 شارع الطبي، القاهرة، مصر">123 شارع الطبي، القاهرة، مصر</p>
+                                </div>
+                                
+                                <div class="info-card">
+                                    <i class="fas fa-shield-alt"></i>
+                                    <h4 data-en="Safety First" data-ar="الأمان أولاً">الأمان أولاً</h4>
+                                    <p data-en="All COVID-19 safety protocols followed" data-ar="نتبع جميع بروتوكولات السلامة من كوفيد-19">نتبع جميع بروتوكولات السلامة من كوفيد-19</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- My Bookings Section -->
+        <section id="bookings" class="page-section bookings-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title" data-en="My Bookings" data-ar="حجوزاتي">حجوزاتي</h2>
+                    <p class="section-subtitle" data-en="View and manage your appointments" data-ar="عرض وإدارة مواعيدك">عرض وإدارة مواعيدك</p>
+                </div>
+                
+                <div id="bookingsList" class="bookings-list">
+                    <div class="empty-state">
+                        <i class="fas fa-calendar-times"></i>
+                        <h3 data-en="No bookings yet" data-ar="لا توجد حجوزات حتى الآن">لا توجد حجوزات حتى الآن</h3>
+                        <p data-en="Book your first appointment to get started" data-ar="احجز موعدك الأول للبدء">احجز موعدك الأول للبدء</p>
+                        <button class="btn-primary" onclick="navigateTo('appointments')">
+                            <i class="fas fa-plus"></i>
+                            <span data-en="Book Now" data-ar="احجز الآن">احجز الآن</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="page-section services-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title" data-en="Our Services" data-ar="خدماتنا">خدماتنا</h2>
+                    <p class="section-subtitle" data-en="Comprehensive medical care tailored to your needs" data-ar="رعاية طبية شاملة مصممة خصيصاً لاحتياجاتك">رعاية طبية شاملة مصممة خصيصاً لاحتياجاتك</p>
+                </div>
+                
+                <div class="row g-4">
+                    <div class="col-md-6 col-lg-4">
+                        <div class="service-card">
+                            <div class="service-icon">
+                                <i class="fas fa-comments"></i>
+                            </div>
+                            <h3 data-en="Language Assessment" data-ar="تقييم اللغة">تقييم اللغة</h3>
+                            <p data-en="Comprehensive evaluation of language skills and communication abilities" data-ar="تقييم شامل لمهارات اللغة وقدرات التواصل">تقييم شامل لمهارات اللغة وقدرات التواصل</p>
+                        </div>
+                    </div>
+                    
+                    <div class="col-md-6 col-lg-4">
+                        <div class="service-card">
+                            <div class="service-icon">
+                                <i class="fas fa-child"></i>
+                            </div>
+                            <h3 data-en="Speech Therapy for Children" data-ar="علاج التخاطب للأطفال">علاج التخاطب للأطفال</h3>
+                            <p data-en="Specialized therapy for articulation, language delays, and childhood speech disorders" data-ar="علاج متخصص لاضطرابات النطق وتأخر اللغة عند الأطفال">علاج متخصص لاضطرابات النطق وتأخر اللغة عند الأطفال</p>
+                        </div>
+                    </div>
+                    
+                    <div class="col-md-6 col-lg-4">
+                        <div class="service-card">
+                            <div class="service-icon">
+                                <i class="fas fa-volume-up"></i>
+                            </div>
+                            <h3 data-en="Articulation Therapy" data-ar="علاج النطق">علاج النطق</h3>
+                            <p data-en="Correcting pronunciation and articulation issues for clearer speech" data-ar="تصحيح مشاكل النطق والتلفظ للحصول على كلام أوضح">تصحيح مشاكل النطق والتلفظ للحصول على كلام أوضح</p>
+                        </div>
+                    </div>
+                    
+                    <div class="col-md-6 col-lg-4">
+                        <div class="service-card">
+                            <div class="service-icon">
+                                <i class="fas fa-microphone"></i>
+                            </div>
+                            <h3 data-en="Voice Therapy" data-ar="علاج الصوت">علاج الصوت</h3>
+                            <p data-en="Treatment for voice disorders, hoarseness, and vocal strain" data-ar="علاج اضطرابات الصوت والبحة وإجهاد الحبال الصوتية">علاج اضطرابات الصوت والبحة وإجهاد الحبال الصوتية</p>
+                        </div>
+                    </div>
+                    
+                    <div class="col-md-6 col-lg-4">
+                        <div class="service-card">
+                            <div class="service-icon">
+                                <i class="fas fa-brain"></i>
+                            </div>
+                            <h3 data-en="Stuttering Treatment" data-ar="علاج التأتأة">علاج التأتأة</h3>
+                            <p data-en="Evidence-based approaches to manage and reduce stuttering" data-ar="أساليب علمية مثبتة لإدارة وتقليل التأتأة">أساليب علمية مثبتة لإدارة وتقليل التأتأة</p>
+                        </div>
+                    </div>
+                    
+                    <div class="col-md-6 col-lg-4">
+                        <div class="service-card">
+                            <div class="service-icon">
+                                <i class="fas fa-handshake"></i>
+                            </div>
+                            <h3 data-en="Social Communication" data-ar="التواصل الاجتماعي">التواصل الاجتماعي</h3>
+                            <p data-en="Developing social skills and pragmatic language abilities" data-ar="تطوير المهارات الاجتماعية وقدرات اللغة العملية">تطوير المهارات الاجتماعية وقدرات اللغة العملية</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="page-section about-section">
+            <div class="container">
+                <div class="row align-items-center g-5">
+                    <div class="col-lg-5">
+                        <div class="about-image">
+                            <div class="image-decoration"></div>
+                            <i class="fas fa-user-md"></i>
+                        </div>
+                    </div>
+                    <div class="col-lg-7">
+                        <div class="about-content">
+                            <span class="badge-custom" data-en="About Me" data-ar="عني">عني</span>
+                            <h2 class="section-title" data-en="Dr. Aya Jaber" data-ar="د. آية جابر">د. آية جابر</h2>
+                            <p class="lead" data-en="Certified Speech-Language Pathologist with 4+ years of experience helping children and adults overcome communication challenges." data-ar="أخصائية تخاطب معتمدة مع أكثر من 4 سنوات من الخبرة في مساعدة الأطفال والكبار على التغلب على تحديات التواصل.">
+                                أخصائية تخاطب معتمدة مع أكثر من 4 سنوات من الخبرة في مساعدة الأطفال والكبار على التغلب على تحديات التواصل.
+                            </p>
+                            
+                            <div class="credentials">
+                                <div class="credential-item">
+                                    <i class="fas fa-graduation-cap"></i>
+                                    <div>
+                                        <h4 data-en="Education" data-ar="التعليم">التعليم</h4>
+                                        <p data-en="Bachelor in Speech-Language Pathology, Cairo University, 2020" data-ar="بكالوريوس التخاطب وعلاج اضطرابات النطق واللغة، جامعة القاهرة، 2020">بكالوريوس التخاطب وعلاج اضطرابات النطق واللغة، جامعة القاهرة، 2020</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="credential-item">
+                                    <i class="fas fa-certificate"></i>
+                                    <div>
+                                        <h4 data-en="Specialization" data-ar="التخصص">التخصص</h4>
+                                        <p data-en="Speech Therapy & Communication Disorders" data-ar="التخاطب وعلاج اضطرابات التواصل">التخاطب وعلاج اضطرابات التواصل</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="credential-item">
+                                    <i class="fas fa-award"></i>
+                                    <div>
+                                        <h4 data-en="Expertise" data-ar="مجالات الخبرة">مجالات الخبرة</h4>
+                                        <p data-en="Language delays, Articulation disorders, Stuttering, Voice therapy" data-ar="تأخر اللغة، اضطرابات النطق، التأتأة، علاج الصوت">تأخر اللغة، اضطرابات النطق، التأتأة، علاج الصوت</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="page-section contact-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title" data-en="Get In Touch" data-ar="تواصل معنا">تواصل معنا</h2>
+                    <p class="section-subtitle" data-en="We're here to answer your questions" data-ar="نحن هنا للإجابة على أسئلتك">نحن هنا للإجابة على أسئلتك</p>
+                </div>
+                
+                <div class="row g-4">
+                    <div class="col-lg-4">
+                        <div class="contact-info-card">
+                            <i class="fas fa-phone-alt"></i>
+                            <h4 data-en="Phone" data-ar="الهاتف">الهاتف</h4>
+                            <p>+20 123 456 7890</p>
+                            <p>+20 987 654 3210</p>
+                        </div>
+                    </div>
+                    
+                    <div class="col-lg-4">
+                        <div class="contact-info-card">
+                            <i class="fas fa-envelope"></i>
+                            <h4 data-en="Email" data-ar="البريد الإلكتروني">البريد الإلكتروني</h4>
+                            <p>info@drayajaber.com</p>
+                            <p>appointments@drayajaber.com</p>
+                        </div>
+                    </div>
+                    
+                    <div class="col-lg-4">
+                        <div class="contact-info-card">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <h4 data-en="Address" data-ar="العنوان">العنوان</h4>
+                            <p data-en="123 Medical Street" data-ar="123 شارع الطبي">123 شارع الطبي</p>
+                            <p data-en="Cairo, Egypt" data-ar="القاهرة، مصر">القاهرة، مصر</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="social-links">
+                    <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Toast Notification -->
+    <div class="toast-container" id="toastContainer"></div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Custom Scripts -->
+    <script src="script.js"></script>
+    <script src="app.ts"></script>
+</body>
+</html>
